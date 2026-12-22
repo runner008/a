@@ -1,0 +1,10 @@
+on: workflow_dispatch
+jobs:
+  mactestaaa:
+    runs-on: macos-latest
+    timeout-minutes: 3600
+    steps:
+      - uses: owenthereal/action-upterm@v2
+        with:
+          limit-access-to-actor: true
+          full-access: true
